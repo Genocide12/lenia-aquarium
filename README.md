@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Самостоятельная версия Lenia с живой экосистемой, атласом организмов и дневником наблюдений. Смежные проекты: [Lenia](https://github.com/Genocide12/lenia), [Пруд](https://github.com/Genocide12/lenia-pond).
+
+**EN.** Standalone Lenia edition featuring an artificial-life ecosystem, organism atlas and observation journal. Related: [Lenia](https://github.com/Genocide12/lenia), [Pond](https://github.com/Genocide12/lenia-pond).
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/lenia-aquarium) · [Открыть / Open](https://genocide12.github.io/lenia-aquarium/)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 # Ления · живой аквариум
 
 Интерактивная искусственная жизнь прямо в браузере: цифровые существа **рождаются, плавают,
